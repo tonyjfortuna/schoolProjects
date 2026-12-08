@@ -1,6 +1,6 @@
 # 📚 schoolProjects
 
-Coursework from my B.S. in Software Engineering at SNHU. Each folder covers a specific course and includes working code, not just write ups.
+Coursework from my B.S. in Computer Science (Software Engineering concentration) at SNHU. Each folder covers a specific course and includes working code, not just write ups.
 
 ## 🗂️ Contents
 
@@ -10,4 +10,4 @@ Coursework from my B.S. in Software Engineering at SNHU. Each folder covers a sp
 
 ## 📝 A note on Introduction to Scripting and Foundations in App Development
 
-The original submissions for these two courses were design documents: pseudocode and flowcharts describing how each program should work. This repo contains working Python implementations built from those original designs, not new assignments. See each folder's README for specifics.
+The original submissions for these two courses were design documents: pseudocode and flowcharts describing how each program should work. This repo contains working implementations built from those original designs (Python for Introduction to Scripting, Java for Foundations in App Development), not new assignments. See each folder's README for specifics.
